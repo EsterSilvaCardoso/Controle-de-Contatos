@@ -1,0 +1,25 @@
+﻿# Build results
+bin/
+obj/
+publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Secrets - NUNCA subir senhas!
+appsettings.Development.json
+secrets.json
+
+# Logs
+*.log
+logs/
+
+# NuGet
+*.nupkg
+packages/
+
+# Test results
+TestResults/
